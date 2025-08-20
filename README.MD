@@ -87,3 +87,51 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+📝 Passo a Passo Explicado
+
+Carregar a imagem original
+
+Image.open("simple_icon.png") abre a imagem.
+
+img.show() exibe a imagem para visualização inicial.
+
+Converter a imagem em dados binários
+
+np.array(img) transforma a imagem em um array NumPy.
+
+.tobytes() converte o array em sequência binária.
+
+Salvar em um arquivo binário
+
+Arquivo original_img.bin criado no modo wb.
+
+Dados gravados com file.write().
+
+Copiar o arquivo binário
+
+Leitura com rb e escrita em copy_img.bin.
+
+Manipular os dados
+
+Conversão para bytearray para modificar bytes.
+
+Exemplo: data[::-1] → inverte todos os bytes.
+
+Carregar e exibir a imagem modificada
+
+np.frombuffer() reconstrói o array com os bytes.
+
+Image.fromarray() gera a imagem novamente.
+
+modified_img.show() exibe o resultado.
+
+📌 Pontos Importantes
+
+wb / rb → abrem arquivos no modo binário.
+
+.tobytes() → converte arrays NumPy em bytes.
+
+bytearray → permite manipular os bytes diretamente.
+
+Mostra como pequenas alterações nos dados binários impactam no conteúdo visual de uma imagem.
